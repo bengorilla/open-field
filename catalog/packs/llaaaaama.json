@@ -1,0 +1,19 @@
+{
+  "id": "llaaaaama",
+  "author": "bengorilla",
+  "status": "listed",
+  "categories": [
+    "synths"
+  ],
+  "description": "llaaaaama: a monophonic singing synth with smooth vowel morphing, glide, vibrato and an animated neural-network llama.",
+  "repository": "https://github.com/bengorilla/op1f-llaaaaama",
+  "path": "packs/llaaaaama.pack",
+  "version": 5,
+  "firmware": "1.7.3",
+  "needs": [],
+  "folders": [],
+  "picture": {
+    "path": "thumbs/llama.png"
+  },
+  "follow": "main"
+}
